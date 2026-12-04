@@ -1,0 +1,8 @@
+#program to illustrate the mathmodule functions 
+import math
+
+val = int(input())
+print("the pi value is:",math.pi)
+print("the square root is:",math.sqrt(val))
+print("the cosine value is:",math.cos(val))
+print("the sine value is:",math.sin(math.pi/2))
